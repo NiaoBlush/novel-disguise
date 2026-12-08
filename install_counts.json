@@ -3541,6 +3541,14 @@
     },
     "2026-12-06": {
         "installs": 1,
-        "update_checks": 216
+        "update_checks": 235
+    },
+    "2026-12-07": {
+        "installs": 4,
+        "update_checks": 349
+    },
+    "2026-12-08": {
+        "installs": 3,
+        "update_checks": 66
     }
 }
