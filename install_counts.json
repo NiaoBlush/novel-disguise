@@ -3548,7 +3548,11 @@
         "update_checks": 349
     },
     "2026-12-08": {
-        "installs": 3,
-        "update_checks": 66
+        "installs": 6,
+        "update_checks": 372
+    },
+    "2026-12-09": {
+        "installs": 0,
+        "update_checks": 0
     }
 }
