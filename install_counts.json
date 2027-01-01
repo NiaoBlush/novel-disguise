@@ -3641,6 +3641,10 @@
     },
     "2026-12-31": {
         "installs": 1,
-        "update_checks": 332
+        "update_checks": 355
+    },
+    "2027-01-01": {
+        "installs": 0,
+        "update_checks": 253
     }
 }
